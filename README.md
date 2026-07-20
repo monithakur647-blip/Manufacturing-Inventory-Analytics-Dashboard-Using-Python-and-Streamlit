@@ -62,10 +62,8 @@ streamlit run app.py
 - Dashboard Development
 - Streamlit
 - Python Programming
-
-## 📸 Dashboard Preview
-     click here th view tha dashboard:
-     https://github.com/monithakur647-blip/Manufacturing-Inventory-Analytics-Dashboard-Using-Python-and-         Streamlit/blob/main/Streamlit%20Dashboard.png
+- ![Streamlit Dashboard](./Streamlit%20Dashboard.png)
+        
 
 
      
