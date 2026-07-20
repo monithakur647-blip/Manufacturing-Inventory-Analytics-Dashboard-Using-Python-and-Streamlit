@@ -28,7 +28,14 @@ An interactive dashboard was developed using Streamlit.
 - Unit Price Distribution
 - Correlation Heatmap
 - Interactive Streamlit Dashboard
+- 
+## Dashboard Features
 
+- Interactive filters for better data exploration:
+  - Machine ID
+  - Supplier
+  - Status
+  - Machine Name
 
 ## 📈 Dashboard Visualizations
 - Status Distribution (Pie Chart)
@@ -65,7 +72,9 @@ streamlit run app.py
 
 ## Streamlit Dashboard
 - ![Streamlit Dashboard](./Streamlit%20Dashboard.png)
-        
+
+-  Interactive filters are available to explore data based on Machine ID, Supplier, Status, Machine Name.
+     
 
 
      
