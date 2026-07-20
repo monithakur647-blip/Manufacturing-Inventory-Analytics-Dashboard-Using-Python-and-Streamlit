@@ -64,7 +64,7 @@ streamlit run app.py
 - Python Programming
 
 ## 📸 Dashboard Preview
-
+   "C:\Users\DEll\OneDrive\Advance Python\Streamlit dashboard.png"
 
 
      
