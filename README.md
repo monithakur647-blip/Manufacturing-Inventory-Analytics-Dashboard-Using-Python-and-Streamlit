@@ -68,12 +68,12 @@ streamlit run app.py
 - Data Visualization
 - Dashboard Development
 - Streamlit
-- Python Programming
+- Python Programmingl
 
 ## Streamlit Dashboard
 - ![Streamlit Dashboard](./Streamlit%20Dashboard.png)
 
--  Interactive filters are available to explore data based on Machine ID, Supplier, Status, Machine Name.
+-  Interactive filters are available to explore data based on Machine ID, Supplier, Status, Material Name.
      
 
 
