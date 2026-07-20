@@ -62,6 +62,8 @@ streamlit run app.py
 - Dashboard Development
 - Streamlit
 - Python Programming
+
+## Streamlit Dashboard
 - ![Streamlit Dashboard](./Streamlit%20Dashboard.png)
         
 
