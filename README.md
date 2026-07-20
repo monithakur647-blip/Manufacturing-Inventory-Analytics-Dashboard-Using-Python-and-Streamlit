@@ -65,7 +65,7 @@ streamlit run app.py
 
 ## 📸 Dashboard Preview
      click here th view tha dashboard:
-     Stream Dashboard.png
+     Streamlit Dashboard.png
 
 
      
